@@ -81,15 +81,15 @@ json.loads працює з аналогічними аргументами, ал
 '''matplotlib.artist.Artist''' - об’єкт, який використовує візуалізатор (render), щоб малювати на Canvas.
 Розробити приклад використання відповідних модулів, пакунків модулів, бібліотек для роботи з даними, які будуть отримані з мережі Інтернет.
 
-<code>from __future__ import print_function
-import time
-import intrinio_sdk
-from intrinio_sdk.rest import ApiException
+ from __future__ import print_function
+ import time
+ import intrinio_sdk
+ from intrinio_sdk.rest import ApiException
 
-intrinio_sdk.ApiClient(
+ intrinio_sdk.ApiClient(
 ).configuration.api_key['api_key'] = 'OjE3ZWZmZjFhMGJkMmI2ZjQ0ZjcwMDdjMGVjNjA4ZDQw'
 
-fundamentals_api = intrinio_sdk.FundamentalsApi()
+ fundamentals_api = intrinio_sdk.FundamentalsApi()
 
 #str | A Company identifier (Ticker, CIK, LEI, Intrinio ID)
 identifier = 'DIS'
