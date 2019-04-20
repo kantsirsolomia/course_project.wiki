@@ -70,12 +70,12 @@
             i += 1 
     def check_latest(self):
         pass
-if __name__ == '__main__':
-    year = 2000
-    atd = MoviesBase()
-    atd.set_movies_dict(year)
-    data = atd.movies_dict
-    print(data)</nowiki>
+ if __name__ == '__main__':
+     year = 2000
+     atd = MoviesBase()
+     atd.set_movies_dict(year)
+     data = atd.movies_dict
+     print(data)</nowiki>
 
 ==Діаграма класу для реалізації необхідної структури даних==
 https://github.com/kantsirsolomia/course_project/files/3100529/MovieBase-2.pdf
