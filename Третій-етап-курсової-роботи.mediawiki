@@ -84,8 +84,8 @@ https://github.com/kantsirsolomia/course_project/files/3100541/id_2000.txt
      data = atd.movies_dict
      print(data)</nowiki>
 
-==Діаграма класу для реалізації необхідної структури даних==
+==Діаграма класу для реалізації абстрактного типу даних==
 https://github.com/kantsirsolomia/course_project/files/3100529/MovieBase-2.pdf
 
-==Діаграма класу для реалізації абстрактного типу даних==
+==Діаграма класу для необхідної структури даних==
 https://github.com/kantsirsolomia/course_project/files/3100552/MoviesFull.pdf
