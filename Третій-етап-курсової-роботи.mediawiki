@@ -26,14 +26,14 @@
 
 ==Приклад використанням реалізації абстрактного типу даних==
  <nowiki>import json
-import http.client
-from last_id import *
+ import http.client
+ from last_id import *
 
 
-class MoviesBase:
-    def __init__(self):
-        self.movies_dict = {}
-        self.last_movie = last_movie
+ class MoviesBase:
+     def __init__(self):
+         self.movies_dict = {}
+         self.last_movie = last_movie
 
     def set_movies_dict(self, year):
         file = 'id_' + str(year) + '.txt'
