@@ -29,3 +29,4 @@
 https://github.com/kantsirsolomia/course_project/files/3100529/MovieBase-2.pdf
 
 ==Діаграма класу для реалізації абстрактного типу даних==
+https://github.com/kantsirsolomia/course_project/issues/3#issue-435433541
