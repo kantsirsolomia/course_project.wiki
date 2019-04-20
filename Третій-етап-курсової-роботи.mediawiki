@@ -25,6 +25,8 @@
 Функція set_companies згодом заповнювати пусті комірки з раніше присвоєним значенням None інформацією про акції компаній - виробників.
 
 ==Приклад використанням реалізації абстрактного типу даних==
+Допоміжний файл "id_2000.txt"
+https://github.com/kantsirsolomia/course_project/files/3100541/id_2000.txt
  <nowiki>import json
  import http.client
  from last_id import *
