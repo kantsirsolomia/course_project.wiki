@@ -88,4 +88,4 @@ https://github.com/kantsirsolomia/course_project/files/3100541/id_2000.txt
 https://github.com/kantsirsolomia/course_project/files/3100529/MovieBase-2.pdf
 
 ==Діаграма класу для реалізації абстрактного типу даних==
-https://github.com/kantsirsolomia/course_project/files/3100550/MoviesFull.1.pdf
+https://github.com/kantsirsolomia/course_project/files/3100552/MoviesFull.pdf
