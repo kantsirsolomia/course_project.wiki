@@ -27,6 +27,8 @@
 ==Приклад використанням реалізації абстрактного типу даних==
 Допоміжний файл "id_2000.txt"
 https://github.com/kantsirsolomia/course_project/files/3100541/id_2000.txt
+Допоміжний модуль "last_id"
+ <nowiki>last_movie = 594749</nowiki>
  <nowiki>import json
  import http.client
  from last_id import *
