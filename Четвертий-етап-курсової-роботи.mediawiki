@@ -5,6 +5,10 @@ https://github.com/kantsirsolomia/course_project/blob/master/atd.py
 https://github.com/kantsirsolomia/course_project/blob/master/data_type.py
 
 ==Розробити набір модульних тестів для перевірки працездатності розробленої реалізації абстрактного типу даних==
+Тестовий модуль:
+https://github.com/kantsirsolomia/course_project/blob/master/test_data_type.py
+Файл, що імпортується:
+
 ==Накопичити дані для обробки та коротко описати, обсяг даних, які накопичені для подальшої обробки.==
 Накопичено:
 *3000 скорочень компаній, які будуть відфільтровуватись та використовуватись в функції для обчислення акцій компаній;
