@@ -7,7 +7,9 @@ https://github.com/kantsirsolomia/course_project/blob/master/data_type.py
 ==Розробити набір модульних тестів для перевірки працездатності розробленої реалізації абстрактного типу даних==
 Тестовий модуль:
 https://github.com/kantsirsolomia/course_project/blob/master/test_data_type.py
+
 Файл, що імпортується:
+https://github.com/kantsirsolomia/course_project/blob/master/sorted_dict.json
 
 ==Накопичити дані для обробки та коротко описати, обсяг даних, які накопичені для подальшої обробки.==
 Накопичено:
